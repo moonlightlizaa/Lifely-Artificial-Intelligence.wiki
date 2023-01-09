@@ -19,6 +19,7 @@ Er is naast een styleguide ook de volgende content aangeleverd:
 * Illustraties 
 * Icon
 * Logo (Verschillende versies van het logo, inclusief een favicon)
+* Opdrachtomschrijving (Heel erg handig!)
 
 Ook is er aangegeven dat je contact mag opnemen als je meer foto's nodig hebt. Het is aangeleverd via een Google Drive map. 
 
