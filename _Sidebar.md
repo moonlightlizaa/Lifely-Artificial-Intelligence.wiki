@@ -7,4 +7,4 @@ Er is ook een planning te zien in de projects tab!
 
 ***
 
-Veel plezier💗
+Veel plezier!💗🫧🌷
