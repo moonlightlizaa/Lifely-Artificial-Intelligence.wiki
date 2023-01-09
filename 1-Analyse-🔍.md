@@ -4,6 +4,8 @@
 
 ## Planning ⏰
 
+Ik hou mijn planning bij met een projectboard. Hierin zet ik al mijn taken en hou ik bij waarmee ik bezig ben en wat er allemaal al gedaan is.  Ik vind dit heel overzichtelijk. 
+
 ## De Opdrachtgever: Styleguide 
 
 De opdrachtgever heeft een styleguide aangeleverd met hierin de huisstijl van Lifely. Er is aangegeven dat zij de huisstijl wel over de hele site gebruiken en dat ze het fijn vinden als wij het ook aanhouden in de opdracht. Je mag wel extra lichte kleuren toevoegen, maar omdat het vooral een licht merk is willen zij dus geen donkere website hebben. 
