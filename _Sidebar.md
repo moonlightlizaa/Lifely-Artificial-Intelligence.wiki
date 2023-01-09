@@ -9,4 +9,5 @@ Er is ook een planning te zien in de projects tab!
 <br>
 [Analyse](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Analyse)
 
+***
 Veel plezier!💗🫧🌷
