@@ -1,1 +1,1 @@
-HI
+Welkom in de wiki van het project Lively!💗
