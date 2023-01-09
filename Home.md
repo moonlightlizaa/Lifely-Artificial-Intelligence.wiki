@@ -1,4 +1,4 @@
-# Lifely
+# Project Lifely
 
 Welkom in de wiki voor sprint 6! We zijn begonnen met een nieuw jaar en een nieuwe opdrachtgever! 
 
