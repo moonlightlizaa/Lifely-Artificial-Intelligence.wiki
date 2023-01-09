@@ -1,4 +1,4 @@
-Welkom in de wiki van het project Lively!
+# Welkom in de wiki van het project Lively!
 
 ***
 
