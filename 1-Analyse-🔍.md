@@ -11,7 +11,7 @@ De opdrachtgever heeft een styleguide aangeleverd met hierin de huisstijl van Li
 ![Styleguide (1)](https://user-images.githubusercontent.com/106411511/211349423-b3e8eb1a-ad83-4842-bf12-910be9db417c.png)
 
 
-## Content
+## De Opdrachtgever: Content
 
 Er is naast een styleguide ook de volgende content aangeleverd: 
 * Copy
