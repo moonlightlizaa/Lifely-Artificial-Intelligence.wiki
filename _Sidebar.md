@@ -8,6 +8,8 @@ Er is ook een planning te zien in de projects tab!
 [Lifely](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki)
 <br>
 [Analyse](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Analyse)
+<br>
+[Ontwerpen](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Ontwerpen)
 
 ***
 Veel plezier!💗🫧🌷
