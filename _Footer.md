@@ -1,1 +1,1 @@
-Made with lots of love! 💗🫧🌷 by eliza lacroes
+made with lots of love! 💗🫧🌷 by eliza lacroes
