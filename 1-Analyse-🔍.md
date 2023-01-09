@@ -4,7 +4,10 @@
 
 ## Planning ⏰
 
-Ik hou mijn planning bij met een projectboard. Hierin zet ik al mijn taken en hou ik bij waarmee ik bezig ben en wat er allemaal al gedaan is.  Ik vind dit heel overzichtelijk. 
+De opdracht moet af zijn voor 26 januari. Dus ik heb een goeie planning nodig. Ik hou mijn planning bij met een projectboard. Hierin zet ik al mijn taken en hou ik bij waarmee ik bezig ben en wat er allemaal al gedaan is.   Om het overzichtelijk te houden heb ik voor de grootste gedeeltes van de dev-lifecycle een aparte project board gemaakt. Hieronder heb ik nog aparte linkjes gezet. 
+
+* [Analyse](https://github.com/users/moonlightlizaa/projects/5)
+* [Ontwerpen](https://github.com/users/moonlightlizaa/projects/6/views/1?layout=board)
 
 ## De Opdrachtgever: Styleguide 
 
