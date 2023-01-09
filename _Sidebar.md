@@ -10,15 +10,15 @@ Ik heb mijn wiki ingedeeld volgens de developers lifecycle:
 <br>
 [🌷 - Lifely](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki)
 <br>
-[🌷 - Analyse](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Analyse)
+[🫧 - Analyse](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Analyse)
 <br>
 [🌷 - Debriefing](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Debriefing)
 <br>
-[🌷 - Ontwerpen](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Ontwerpen)
+[🫧 - Ontwerpen](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Ontwerpen)
 <br>
 [🌷 - Bouwen](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Bouwen)
 <br>
-[🌷 - Integreren](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Integreren)
+[🫧 - Integreren](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Integreren)
 <br>
 [🌷 - Testen](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Testen)
 <br>
