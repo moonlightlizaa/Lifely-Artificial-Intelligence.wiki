@@ -12,6 +12,8 @@ Ik heb mijn wiki ingedeeld volgens de developers lifecycle:
 <br>
 [Analyse](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Analyse)
 <br>
+[Debriefing](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Debriefing)
+<br>
 [Ontwerpen](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Ontwerpen)
 <br>
 [Bouwen](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Bouwen)
