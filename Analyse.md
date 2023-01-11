@@ -1,5 +1,7 @@
 # Analyse 🔍
 
+Op maandag 9 januari zijn wij begonnen met sprint 6 en hebben wij nieuwe opdrachtgevers gekregen. Ik maak deze sprint een web pagina voor Lifely. Zij hebben alleen nieuwe pagina nodig voor de website. Wij zijn om 14:00 naar de briefing gegaan van de opdrachtgever. Ik hou natuurlijk alles bij in de wiki. 
+
 ## Debriefing 📝
 
 De debriefing hebben we gezamenlijk geschreven als groep, omdat we dezelfde opdracht hadden. Wij hebben ervoor gezorgd dat we allemaal een deel hebben gemaakt en houden contact met elkaar in een WhatsApp groepsgesprek om te aanpassingen te maken. Ook was dit een goeie oplossing, omdat de opdrachtgever anders 6 debriefings binnen zou krijgen, met daarin dezelfde informatie. 
