@@ -4,7 +4,7 @@
 
 De debriefing hebben we gezamenlijk geschreven als groep, omdat we dezelfde opdracht hadden. Wij hebben ervoor gezorgd dat we allemaal een deel hebben gemaakt en houden contact met elkaar in een WhatsApp groepsgesprek om te aanpassingen te maken. Ook was dit een goeie oplossing, omdat de opdrachtgever anders 6 debriefings binnen zou krijgen, met daarin dezelfde informatie. 
 
-Ik heb hier nog een link naar de debriefing (om het overzichtelijk te houden natuurlijk).
+Ik heb [hier](https://github.com/moonlightlizaa/the-startup-responsive-interactieve-website/wiki/Debriefing) nog een link naar de debriefing (om het overzichtelijk te houden natuurlijk).
 
 ## Planning ⏰
 
