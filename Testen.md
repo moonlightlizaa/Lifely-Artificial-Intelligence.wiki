@@ -1,1 +1,21 @@
 # Testen
+
+## Media Queries testen 
+
+De eerste keer dat ik mijn media queries had toegevoegd in mijn CSS file heb ik eerst even gekeken of het wel goed werkt, voordat ik verder ging. Ik heb de web page live gezet en vervolgens geopend op mijn telefoon (iPhone 14 Pro Max), macbook (16-inch) en mijn iPad pro (11-inch).
+In mijn CSS heb ik voor mobile een rode achtergrond, tablet een groene achtergrond, kleine laptop schermen een donkerrode achtergrond en voor grote schermen zoals desktops een paarse achtergrond. 
+
+Hier zijn screenshots van mijn resultaten:
+
+### Telefoon
+
+![IMG_0337](https://user-images.githubusercontent.com/106411511/212127412-4df171f3-9600-4733-ab55-317480ed94af.PNG)
+
+### iPad (verticaal)
+![IMG_0149](https://user-images.githubusercontent.com/106411511/212128797-6247c233-e9d5-4e98-9d92-a7d7b929075e.PNG)
+
+### iPad (horizontaal)
+![IMG_0150](https://user-images.githubusercontent.com/106411511/212128903-60b52ac8-46a8-453d-bb39-96efc8ed0ee8.PNG)
+
+### Macbook
+<img width="1792" alt="Screenshot 2023-01-12 at 5 44 14 PM" src="https://user-images.githubusercontent.com/106411511/212128037-17a6a831-deaa-4fe2-94f2-ba014a876e97.png">
