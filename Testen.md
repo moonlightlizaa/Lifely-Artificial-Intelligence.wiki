@@ -1,5 +1,13 @@
 # Testen
 
+## Polypane
+
+Na de We ♥ Web met Kilian Valkhof over Responsive Design Ground Rules heb ik kennis gemaakt met [Polypane](https://polypane.app/). Ik vond het heel handig om te gebruiken en gebruik het nu om mijn website te testen. 
+
+## Images
+
+Ik zag dat mijn afbeeldingen heel erg langzaam laadde op de pagina. Dit kwam omdat de bestanden van de plaatjes heel groot waren. Dus heb ik gebruik gemaakt van mijn voorkennis, en heb ik de afbeelding grootte aangepast met [Photoshop](https://www.adobe.com/nl/products/photoshop/landpb.html?gclid=Cj0KCQiAlKmeBhCkARIsAHy7WVvi0RpQcnczDy5dAvN0ckLW5V7-vXCLAvHuj_3B0fS2EryuIi8nYQYaAuOwEALw_wcB&mv=search&mv=search&sdid=LZ32SYVR&ef_id=Cj0KCQiAlKmeBhCkARIsAHy7WVvi0RpQcnczDy5dAvN0ckLW5V7-vXCLAvHuj_3B0fS2EryuIi8nYQYaAuOwEALw_wcB:G:s&s_kwcid=AL!3085!3!341238469646!e!!g!!photoshop!1441876981!53805773982).
+
 ## Media Queries testen 
 
 De eerste keer dat ik mijn media queries had toegevoegd in mijn CSS file heb ik eerst even gekeken of het wel goed werkt, voordat ik verder ging. Ik heb de web page live gezet en vervolgens geopend op mijn telefoon (iPhone 14 Pro Max), macbook (16-inch) en mijn iPad pro (11-inch).
@@ -17,5 +25,6 @@ Hier zijn screenshots van mijn resultaten:
 ### iPad (horizontaal)
 ![IMG_0150](https://user-images.githubusercontent.com/106411511/212128903-60b52ac8-46a8-453d-bb39-96efc8ed0ee8.PNG)
 
-### Macbook
+### Macbook (16-inch)
 <img width="1792" alt="Screenshot 2023-01-12 at 5 44 14 PM" src="https://user-images.githubusercontent.com/106411511/212128037-17a6a831-deaa-4fe2-94f2-ba014a876e97.png">
+
