@@ -1,5 +1,7 @@
 # Testen
 
+Ik heb mijn website op verschillende momenten getest en ik heb mijn bevindingen hier gedocumenteerd
+
 ## Images
 
 Ik zag dat mijn afbeeldingen heel erg langzaam laadde op de pagina. Dit kwam omdat de bestanden van de plaatjes heel groot waren. Dus heb ik gebruik gemaakt van mijn voorkennis, en heb ik de afbeelding grootte aangepast met [Photoshop](https://www.adobe.com/nl/products/photoshop/landpb.html?gclid=Cj0KCQiAlKmeBhCkARIsAHy7WVvi0RpQcnczDy5dAvN0ckLW5V7-vXCLAvHuj_3B0fS2EryuIi8nYQYaAuOwEALw_wcB&mv=search&mv=search&sdid=LZ32SYVR&ef_id=Cj0KCQiAlKmeBhCkARIsAHy7WVvi0RpQcnczDy5dAvN0ckLW5V7-vXCLAvHuj_3B0fS2EryuIi8nYQYaAuOwEALw_wcB:G:s&s_kwcid=AL!3085!3!341238469646!e!!g!!photoshop!1441876981!53805773982).
