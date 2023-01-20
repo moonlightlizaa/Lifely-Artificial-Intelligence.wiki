@@ -17,4 +17,4 @@ Ik heb mijn custom properties ondertussen aangepast en ook meerdere toegevoegd.
 
 ![bouwen copy](https://user-images.githubusercontent.com/106411511/213693639-53e15276-ea9d-42c5-83ac-3c555d31f1d9.jpg)
 
-Ik heb de lettertypes toegevoegd. 
+Ik heb de lettertypes toegevoegd en in de comments heb ik ook nog even wat richtlijnen toegevoegd.
