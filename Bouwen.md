@@ -11,4 +11,10 @@ Ik heb als eerste media queries toegevoegd aan mijn css en ook custom properties
 
 Ik heb gebruik gemaakt van `min-width` en om mezelf even te helpen heb ik in de comments de breedte in pixels even opgeschreven. 
 
-## 
+## Update: Custom Properties
+
+Ik heb mijn custom properties ondertussen aangepast en ook meerdere toegevoegd.
+
+![bouwen copy](https://user-images.githubusercontent.com/106411511/213693639-53e15276-ea9d-42c5-83ac-3c555d31f1d9.jpg)
+
+Ik heb de lettertypes toegevoegd. 
