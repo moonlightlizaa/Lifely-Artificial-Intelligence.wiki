@@ -16,3 +16,6 @@ Ik heb mijn custom properties ondertussen aangepast en ook meerdere toegevoegd.
 ![bouwen copy](https://user-images.githubusercontent.com/106411511/213693639-53e15276-ea9d-42c5-83ac-3c555d31f1d9.jpg)
 Ik heb de lettertypes toegevoegd en in de comments heb ik ook nog even wat richtlijnen toegevoegd.
 
+## Kalender
+
+Ik heb met behulp van een youtube tutorial een afspraak kalender gemaakt. Je kan nog niet echt een afspraak ermee plannen maar het is een begin. Dit is de tutorial die ik heb gebruikt: [Create A Dynamic Calendar in HTML CSS & JavaScript | Calendar in JavaScript](https://www.youtube.com/watch?v=Z1BGAivZRlE&t=1s&ab_channel=CodingNepal)
