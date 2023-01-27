@@ -12,18 +12,26 @@ Ik heb eerst even wat inspiratie gezocht voor de indeling van de web page. Ik he
 
 Als eerste heb ik schetsen gemaakt op mijn iPad van hoe mijn web page eruit gaat zien. 
 
-**!! UPDATE 16-01-2023** Tijdens het coderen heb ik een design verandering gemaakt, omdat ik erachter kwam dat het design dat ik had gemaakt een beetje lastig was om responsive te maken. Onderin kan je wel nog de oude schetsen zien ;)
+**!! UPDATE 16-01-2023** Tijdens het coderen heb ik een design verandering gemaakt, omdat ik erachter kwam dat het design dat ik had gemaakt een beetje lastig was om responsive te maken. Ik heb hierdoor nieuwe schetsen gemaakt. Onderin kan je wel nog de oude schetsen zien ;)
 
 ### Mobile schetsen 
 
 ![Untitled Notebook-9](https://user-images.githubusercontent.com/106411511/215195069-3e7c190e-d022-48fc-bc2a-e12769ed00c3.jpg)
 
+### Desktop en tablet schetsen
+
+![Untitled Notebook-6](https://user-images.githubusercontent.com/106411511/215205962-4da26330-7e7a-426c-b363-727821094737.jpg)
+
 
 ## Schetsen & Figma (oude versie)
+
+Dit zijn de oude schetsen die ik had gemaakt voordat ik het design had aangepast. 
 
 ### Mobile schetsen (oude versie)
 ![Untitled Notebook-10](https://user-images.githubusercontent.com/106411511/215194881-044162dd-5744-4945-8457-4052cd94b57d.jpg)
 
+### Desktop & tablet schetsen (oude versie)
+![Untitled Notebook-7](https://user-images.githubusercontent.com/106411511/215206084-e615e683-6f4f-4357-aa88-a49f6b91cb67.jpg)
 
 ## Figma (oude versie)
 
