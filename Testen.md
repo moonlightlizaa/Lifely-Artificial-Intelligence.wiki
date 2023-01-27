@@ -14,6 +14,19 @@ De afbeeldingen hadden een hele hoge resolutie van 240 ppi, maar op beeldscherme
 
 Na de We ♥ Web met Kilian Valkhof over Responsive Design Ground Rules heb ik kennis gemaakt met [Polypane](https://polypane.app/). Ik vond het heel handig om te gebruiken en gebruik het nu om mijn website te testen. 
 
+<img width="1791" alt="Screenshot 2023-01-27 at 11 10 21 AM" src="https://user-images.githubusercontent.com/106411511/215061077-f4471048-da9b-432c-9642-8d7670e407c6.png">
+
+
+## Toegankelijkheid Testen
+
+### Lighthouse
+
+Ik had mijn website ook getest op toegankelijkheid. Ik ben erachter gekomen dat ik was vergeten om mijn image ALT terug te zetten na het fixen van een issue die ik had met het laden van mijn afbeeldingen. Mijn afbeeldingen waren eerst namelijk wel te zien via de locale versie van de webpagina, maar toen ik het op GitHub had geplaatst, waren de afbeeldingen niet zichtbaar.
+
+<img width="510" alt="Screenshot 2023-01-27 at 11 12 21 AM" src="https://user-images.githubusercontent.com/106411511/215061482-bc629f1f-fa07-480e-8ad5-5437b1ee2322.png">
+
+
+
 ## Media Queries testen 
 
 De eerste keer dat ik mijn media queries had toegevoegd in mijn CSS file heb ik eerst even gekeken of het wel goed werkt, voordat ik verder ging. Ik heb de web page live gezet en vervolgens geopend op mijn telefoon (iPhone 14 Pro Max), macbook (16-inch) en mijn iPad pro (11-inch).
