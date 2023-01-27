@@ -22,8 +22,8 @@ Ik heb met behulp van een youtube tutorial een afspraak kalender gemaakt, ik had
 
 Je kan nog niet echt een afspraak ermee plannen maar het is een begin. Dit is de tutorial die ik heb gebruikt: [Create A Dynamic Calendar in HTML CSS & JavaScript | Calendar in JavaScript](https://www.youtube.com/watch?v=Z1BGAivZRlE&t=1s&ab_channel=CodingNepal)
 
-## Responsive Design: background image
+## CSS Grid
 
-Ik heb voor de grote schermen een andere indeling voor mijn website. 
+Een groot deel van mijn website is opgebouwd met een CSS Grid. Ik vind het heel handig om te gebruiken voor mijn responsive websites. 
 
 
