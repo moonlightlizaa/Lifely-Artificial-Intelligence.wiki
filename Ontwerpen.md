@@ -35,5 +35,8 @@ Dit zijn de oude schetsen die ik had gemaakt voordat ik het design had aangepast
 
 ## Figma (oude versie)
 
-Ik heb mijn schetsen ook even in Figma gemaakt om een goed beeld te krijgen van hoe alles eruit gaat zien. Na het maken van mijn schetsen in Figma is het voor mij heel makkelijk om het te coderen, omdat ik dan duidelijk kan zien hoe ik mijn layout in elkaar moet zetten. 
+Ik heb mijn schetsen ook even in Figma gemaakt om een goed beeld te krijgen van hoe alles eruit gaat zien. Na het maken van mijn schetsen in Figma is het voor mij heel makkelijk om het te coderen, omdat ik dan duidelijk kan zien hoe ik mijn layout in elkaar moet zetten en meer rekening kan houden met witruimtes 
+
+<img width="1041" alt="Screenshot 2023-01-27 at 10 56 22 PM" src="https://user-images.githubusercontent.com/106411511/215210145-edeab4f8-23ce-45af-9e7a-1c197a912327.png">
+
 
