@@ -14,6 +14,8 @@ De afbeeldingen hadden een hele hoge resolutie van 240 ppi, maar op beeldscherme
 
 Na de We ♥ Web met Kilian Valkhof over Responsive Design Ground Rules heb ik kennis gemaakt met [Polypane](https://polypane.app/). Ik vond het heel handig om te gebruiken en gebruik het nu om mijn website te testen. 
 
+Polypane maakt het heel makkelijk om je website op meerdere schermen te bekijken. Ik heb dit eigenlijk ook gebruikt tijdens het schrijven van mijn code, in plaats van Google Chrome steeds kleiner en groter maken. 
+
 <img width="1791" alt="Screenshot 2023-01-27 at 11 10 21 AM" src="https://user-images.githubusercontent.com/106411511/215061077-f4471048-da9b-432c-9642-8d7670e407c6.png">
 
 
@@ -23,9 +25,9 @@ Na de We ♥ Web met Kilian Valkhof over Responsive Design Ground Rules heb ik k
 
 Ik had mijn website ook getest op toegankelijkheid. Ik ben erachter gekomen dat ik was vergeten om mijn image ALT terug te zetten na het fixen van een issue die ik had met het laden van mijn afbeeldingen. Mijn afbeeldingen waren eerst namelijk wel te zien via de locale versie van de webpagina, maar toen ik het op GitHub had geplaatst, waren de afbeeldingen niet zichtbaar.
 
+Ook waren er contrast problemen. Deze had ik ook al gezien toen ik de website van de opdrachtgever had getest. Ik heb tijdens de presentatie met de opdrachtgever wel aangegeven dat er een contrast probleem was met de roze buttons en de witte tekst. Maar ook de lichtgrijze tekst op de witte achtergrond. Zelf heb ik er op dit moment niets aan gedaan om het te veranderen, want de kleuren stonden vast in de huisstijl en ik wilde er niet van afwijken, omdat ze dat liever niet hadden. 
+
 <img width="510" alt="Screenshot 2023-01-27 at 11 12 21 AM" src="https://user-images.githubusercontent.com/106411511/215061482-bc629f1f-fa07-480e-8ad5-5437b1ee2322.png">
-
-
 
 ## Media Queries testen 
 
