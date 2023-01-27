@@ -24,6 +24,12 @@ Als eerste heb ik schetsen gemaakt op mijn iPad van hoe mijn web page eruit gaat
 
 ![Untitled Notebook-6](https://user-images.githubusercontent.com/106411511/215205962-4da26330-7e7a-426c-b363-727821094737.jpg)
 
+### Figma
+
+<img width="1256" alt="Screenshot 2023-01-27 at 11 11 17 PM" src="https://user-images.githubusercontent.com/106411511/215214817-5dc3649e-615d-41c5-86b7-5b9661e0be0c.png">
+
+<img width="1301" alt="Screenshot 2023-01-27 at 11 13 14 PM" src="https://user-images.githubusercontent.com/106411511/215215261-bfb75517-8fb8-4905-be56-0d89ba1a3267.png">
+
 
 ## Schetsen & Figma (oude versie)
 
@@ -35,7 +41,7 @@ Dit zijn de oude schetsen die ik had gemaakt voordat ik het design had aangepast
 ### Desktop & tablet schetsen (oude versie)
 ![Untitled Notebook-7](https://user-images.githubusercontent.com/106411511/215206084-e615e683-6f4f-4357-aa88-a49f6b91cb67.jpg)
 
-## Figma (oude versie)
+### Figma (oude versie)
 
 Ik heb mijn schetsen ook even in Figma gemaakt om een goed beeld te krijgen van hoe alles eruit gaat zien. Na het maken van mijn schetsen in Figma is het voor mij heel makkelijk om het te coderen, omdat ik dan duidelijk kan zien hoe ik mijn layout in elkaar moet zetten en meer rekening kan houden met witruimtes 
 
