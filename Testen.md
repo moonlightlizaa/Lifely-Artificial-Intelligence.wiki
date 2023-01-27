@@ -29,6 +29,14 @@ Ook waren er contrast problemen. Deze had ik ook al gezien toen ik de website va
 
 <img width="510" alt="Screenshot 2023-01-27 at 11 12 21 AM" src="https://user-images.githubusercontent.com/106411511/215061482-bc629f1f-fa07-480e-8ad5-5437b1ee2322.png">
 
+### Keyboard test
+
+Ik kan niet alles selecteren met mijn keyboard dus daar moet ik nog aan gaan werken. Je kan wel door het menu heen maar daarna springt het alleen naar mijn link.
+
+### Screenreader 
+
+De screenreader leest op dit moment wel voor als je echt de tekst selecteert, maar als je helemaal niets kan zien, of moeite hebt met zien is dit eigenlijk al vervelend. Dus ik moet hiervoor ook een oplossing vinden.
+
 ## Media Queries testen 
 
 De eerste keer dat ik mijn media queries had toegevoegd in mijn CSS file heb ik eerst even gekeken of het wel goed werkt, voordat ik verder ging. Ik heb de web page live gezet en vervolgens geopend op mijn telefoon (iPhone 14 Pro Max), macbook (16-inch) en mijn iPad pro (11-inch).
