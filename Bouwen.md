@@ -29,4 +29,8 @@ Je kan nog niet echt een afspraak ermee plannen maar het is een begin. Dit is de
 
 Een groot deel van mijn website is opgebouwd met een CSS Grid. Ik vind het heel handig om te gebruiken voor mijn responsive websites. 
 
+Ik heb gebruik gemaakt van `grid-template-areas` en `grid-area` voor het maken van verschillende layouts op de pagina.
+
+![wiki2](https://user-images.githubusercontent.com/106411511/215265008-23445fa8-08ca-40e3-ba67-ad77d077a921.jpg)
+
 
