@@ -18,9 +18,12 @@ Ik heb de lettertypes toegevoegd en in de comments heb ik ook nog even wat richt
 
 ## Kalender
 
-Ik heb met behulp van een youtube tutorial een afspraak kalender gemaakt, ik had nog nooit een kalender gemaakt, maar deze kalender gaat mee met real life datums. Ik was eerst van plan om gewoon een tabel te maken met nummers erin. 
+Ik heb met behulp van een youtube tutorial een afspraak kalender gemaakt, ik had nog nooit een kalender gemaakt, maar deze kalender laat wel het hele jaar zien. Ik was eerst van plan om gewoon een tabel te maken met nummers erin. 
 
 Je kan nog niet echt een afspraak ermee plannen maar het is een begin. Dit is de tutorial die ik heb gebruikt: [Create A Dynamic Calendar in HTML CSS & JavaScript | Calendar in JavaScript](https://www.youtube.com/watch?v=Z1BGAivZRlE&t=1s&ab_channel=CodingNepal)
+
+![wiki](https://user-images.githubusercontent.com/106411511/215264704-eb3b78f5-30f3-4944-a80f-f25f4c03dcaf.jpg)
+
 
 ## CSS Grid
 
