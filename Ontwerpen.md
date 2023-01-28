@@ -1,6 +1,10 @@
 # Ontwerpen 🖌
 
-Hier hou ik bij wat ik tijdens mijn ontwerp fase heb gedaan.
+Hier hou ik bij wat ik tijdens mijn ontwerp fase heb gedaan. 
+
+* [Inspiratie](https://github.com/moonlightlizaa/Lifely-Getting-Started-with-Artificial-Intelligence/wiki/Ontwerpen#inspiratie)
+* [Schetsen & Figma](https://github.com/moonlightlizaa/Lifely-Getting-Started-with-Artificial-Intelligence/wiki/Ontwerpen#schetsen--figma)
+* [Schetsen & Figma (oude versie)](https://github.com/moonlightlizaa/Lifely-Getting-Started-with-Artificial-Intelligence/wiki/Ontwerpen#schetsen--figma-oude-versie)
 
 ## Inspiratie 
 
