@@ -23,11 +23,20 @@ Polypane maakt het heel makkelijk om je website op meerdere schermen te bekijken
 
 ### Lighthouse
 
-Ik had mijn website ook getest op toegankelijkheid. Ik ben erachter gekomen dat ik was vergeten om mijn image ALT terug te zetten na het fixen van een issue die ik had met het laden van mijn afbeeldingen. Mijn afbeeldingen waren eerst namelijk wel te zien via de locale versie van de webpagina, maar toen ik het op GitHub had geplaatst, waren de afbeeldingen niet zichtbaar.
+Ik had mijn website ook getest op toegankelijkheid. Ik ben erachter gekomen dat ik was vergeten om mijn image ALT terug te zetten na het fixen van een issue die ik had met het laden van mijn afbeeldingen. Mijn afbeeldingen waren eerst namelijk wel te zien via de locale versie van de webpagina, maar toen ik het op GitHub had geplaatst, waren de afbeeldingen niet zichtbaar. 
 
 Ook waren er contrast problemen. Deze had ik ook al gezien toen ik de website van de opdrachtgever had getest. Ik heb tijdens de presentatie met de opdrachtgever wel aangegeven dat er een contrast probleem was met de roze buttons en de witte tekst. Maar ook de lichtgrijze tekst op de witte achtergrond. Zelf heb ik er op dit moment niets aan gedaan om het te veranderen, want de kleuren stonden vast in de huisstijl en ik wilde er niet van afwijken, omdat ze dat liever niet hadden. 
 
 <img width="510" alt="Screenshot 2023-01-27 at 11 12 21 AM" src="https://user-images.githubusercontent.com/106411511/215061482-bc629f1f-fa07-480e-8ad5-5437b1ee2322.png">
+
+
+***
+
+
+Ik heb uiteindelijk mijn image ALT terug gezet en de test opnieuw gedaan.
+
+<img width="510" alt="Screenshot 2023-01-28 at 1 01 17 PM" src="https://user-images.githubusercontent.com/106411511/215265379-687f9b4b-d14a-46ae-84ff-ee1c1ea6cafa.png">
+
 
 ### Keyboard test
 
