@@ -24,7 +24,6 @@ Je kan nog niet echt een afspraak ermee plannen maar het is een begin. Dit is de
 
 ![wiki](https://user-images.githubusercontent.com/106411511/215264704-eb3b78f5-30f3-4944-a80f-f25f4c03dcaf.jpg)
 
-
 ## CSS Grid
 
 Een groot deel van mijn website is opgebouwd met een CSS Grid. Ik vind het heel handig om te gebruiken voor mijn responsive websites. 
@@ -32,5 +31,7 @@ Een groot deel van mijn website is opgebouwd met een CSS Grid. Ik vind het heel 
 Ik heb gebruik gemaakt van `grid-template-areas` en `grid-area` voor het maken van verschillende layouts op de pagina.
 
 ![wiki2](https://user-images.githubusercontent.com/106411511/215265008-23445fa8-08ca-40e3-ba67-ad77d077a921.jpg)
+
+<img width="1547" alt="Screenshot 2023-01-28 at 12 55 26 PM" src="https://user-images.githubusercontent.com/106411511/215265130-7a0ef925-8069-4144-a583-bdeb481f0922.png">
 
 
